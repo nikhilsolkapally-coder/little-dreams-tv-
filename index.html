@@ -505,6 +505,112 @@ footer a{color:#ffce56}
 @media(max-width:700px){.space-scene{width:min(100%,440px);border-radius:32px}.space-astronaut{width:63%;left:18.5%;top:16%}.space-mascot{width:68px;height:68px;border-radius:21px;font-size:2.65rem}.space-rocket{font-size:40px}.planet-purple{width:72px;height:72px}.planet-gold{width:42px;height:42px}.space-stars{font-size:17px}}
 @media(prefers-reduced-motion:reduce){.space-scene,.space-stars i,.space-planet,.space-astronaut,.astronaut-head,.astronaut-backpack,.space-rocket,.space-mascot,.space-cloud{animation:none!important}}
 
+
+/* Design 2 — Floating Magical Islands, full-site visual refresh */
+:root{
+ --navy:#35416b;--muted:#7180a0;--coral:#ff8da7;--yellow:#ffd36e;--mint:#9cebd5;--sky:#a9e5ff;--lilac:#d4c6ff;--paper:#f4f9ff;--white:#fff;--line:#dceaf8;
+ --shadow:0 18px 50px rgba(71,102,154,.13);--radius:28px;--dream-shadow:0 20px 48px rgba(75,101,159,.15);
+}
+html{background:#eff8ff;color-scheme:light;scroll-behavior:smooth}
+body{background:linear-gradient(180deg,#eaf7ff 0%,#f6f4ff 45%,#fff6f1 100%);color:#35416b;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 9% 8%,#a8e8ff4d,transparent 35%),radial-gradient(ellipse at 88% 24%,#d6c7ff44,transparent 34%),radial-gradient(ellipse at 45% 95%,#ffe6c944,transparent 35%)}
+.announcement{background:linear-gradient(90deg,#7ccff7,#b5a6ff,#f7a8c6);color:#fff;border:0}
+.announcement span{color:#fff9d5}
+.site-header{background:transparent;border:0}
+.site-header .nav{background:#ffffffd9;border:1px solid #ffffffaa;border-radius:25px;box-shadow:0 12px 35px #7ca4d31c;backdrop-filter:blur(18px)}
+.brand-copy{color:#34416c}.brand-copy span{color:#f47f98}.brand-copy small{color:#8190aa}
+.brand-icon{background:linear-gradient(135deg,#ffd5e3,#c3edff,#d5c5ff);box-shadow:0 8px 22px #b6c9f833}
+.nav-links{color:#5b6c8c}
+.nav-links a{color:#5b6c8c;border-radius:14px;transition:all .25s ease}
+.nav-links a:hover,.nav-links a.active{background:#e8f6ff;color:#3d70b3;transform:translateY(-2px)}
+.nav-cta{background:linear-gradient(135deg,#ff91ad,#ffba82);color:#fff;box-shadow:0 8px 20px #ff9ebd33}
+.menu-toggle{background:#e8f4ff;color:#526b91;border:1px solid #cfe4f6}
+.hero{background:linear-gradient(180deg,#b9e9ff 0%,#d7f2ff 40%,#e9e9ff 100%);color:#35416b;position:relative;isolation:isolate;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(circle at 15% 16%,#fff8 0 4%,transparent 4.5%),radial-gradient(circle at 78% 18%,#fff7 0 3%,transparent 3.5%),radial-gradient(circle at 50% 45%,#fff4,transparent 50%);animation:magicSkyPulse 9s ease-in-out infinite}
+.hero:after{content:"";position:absolute;bottom:-70px;left:-8%;width:116%;height:190px;border-radius:50%;background:linear-gradient(180deg,#c8f0d9,#aee5c8);z-index:-1;filter:blur(1px)}
+.hero-grid{grid-template-columns:1fr 1.05fr;gap:4vw}
+.hero .eyebrow{background:#ffffffa6;border:1px solid #ffffffb9;color:#6c70b6;box-shadow:0 5px 20px #7ca4d320}
+.hero h1{color:#35416b;text-shadow:none;font-size:clamp(3.2rem,6vw,5.5rem)}
+.hero h1 .highlight{color:#f37f9d}
+.hero p{color:#6c7b9b}
+.hero-note{background:#ffffffa6;border:1px solid #ffffffaa;color:#7180a0;border-radius:18px;backdrop-filter:blur(8px)}
+.avatar-stack span{border-color:#fff;background:#ffe1a4}
+.button-primary{background:linear-gradient(135deg,#ff8fae,#ffb37d);color:#fff;box-shadow:0 12px 26px #ff9ab833}
+.button-light{background:#ffffffc9;color:#536b92;border:1px solid #d8eaf9}
+.button-dark{background:#7488c8;color:#fff}
+.hero-visual{min-height:500px;position:relative}
+.hero-visual:before{background:radial-gradient(circle,#ffffff55 0 25%,transparent 68%)}
+.hero-visual:after{display:none}
+.float-card{background:#ffffffd9;color:#536b92;border:1px solid #fff;box-shadow:0 12px 30px #789acb20;backdrop-filter:blur(12px)}
+.float-card strong{color:#7183b6}
+.float-three{color:#ffca4b}
+.kid-banner-wrap{background:linear-gradient(180deg,#e9e9ff,#fff4f5)}
+.kid-banner{background:linear-gradient(105deg,#bdeaff,#d7c8ff,#ffd9e7);border:1px solid #fff;border-radius:25px;box-shadow:0 15px 38px #8ba4d422}
+.kid-banner h2{color:#52689a}.kid-banner .kid-pills span{background:#ffffffc9;color:#6278a3;border:1px solid #fff}
+.trust-strip{background:#f1f8ff;border-block:1px solid #dceaf8}
+.trust-item{background:#ffffffd9;color:#607493;border:1px solid #fff;box-shadow:0 8px 22px #8ba4d21b}
+.section{background:linear-gradient(180deg,#f2f9ff,#f7f5ff);color:#35416b}
+.section:before{opacity:.25;background-image:radial-gradient(2px 2px at 8% 18%,#fff 50%,transparent 60%),radial-gradient(2px 2px at 90% 72%,#b6c9ff 50%,transparent 60%);background-size:230px 200px,310px 280px}
+.section-soft{background:linear-gradient(180deg,#f1f9ff,#fff)}
+.section-pink{background:linear-gradient(145deg,#fff0f5,#fff8ef)}
+.section-blue{background:linear-gradient(145deg,#e9f7ff,#e7f6ef)}
+.section-lilac{background:linear-gradient(145deg,#f0edff,#eaf7ff)}
+.section-head h2{color:#3b4a77}.section-head p{color:#7383a1}
+.section-head .overline,.overline{color:#8194d4}
+.path-card{background:#ffffffd9;border:1px solid #fff;color:#536b91;box-shadow:0 16px 38px #829dc41c}
+.path-card:before{background:var(--card-glow,#82caff);opacity:.17}
+.path-card:nth-child(1){--card-glow:#ffd36e}.path-card:nth-child(2){--card-glow:#77d8ff}.path-card:nth-child(3){--card-glow:#b4a2ff}.path-card:nth-child(4){--card-glow:#ff9fc0}
+.path-icon{background:linear-gradient(145deg,#e8f6ff,#f1eaff);box-shadow:0 8px 22px #829dc41a;border:1px solid #fff}
+.path-card h3{color:#43547f}.path-card p{color:#7383a1}.arrow-link{color:#e985a4}
+.free-showcase{background:linear-gradient(135deg,#d7efff,#d9d1ff,#ffe0ec)!important;border:1px solid #fff;color:#465a8b;box-shadow:0 20px 50px #829dc41c}
+.free-showcase p{color:#7383a1}
+.free-scene{background:linear-gradient(135deg,#c2eaff,#d9d0ff);border:1px solid #fff}
+.scene-letter{color:#f29bb4;text-shadow:0 5px 0 #ffffff55}
+.scene-actions .scene-btn{background:linear-gradient(135deg,#ff91ad,#ffb27c);color:#fff;box-shadow:0 9px 22px #ff9ab833}
+.scene-actions .scene-btn.secondary{background:#ffffffc9;color:#6579a5;border:1px solid #fff}
+.learning-intro,.alphabet-panel,.count-card,.count-art,.play-panel{background:#ffffffd9;border:1px solid #fff;color:#526991;box-shadow:0 16px 38px #829dc41c}
+.learning-intro p,.play-panel p{color:#7383a1}
+.alphabet-grid button,.letter{background:linear-gradient(145deg,#e5f6ff,#eee7ff)!important;color:#6178b1!important;border:1px solid #fff!important;box-shadow:0 4px 12px #8ca6d21a}
+.letter-output{background:linear-gradient(135deg,#e9f6ff,#f1eaff);color:#536b92;border:1px solid #fff}
+.rhymes-feature,.mini-feature,.story-card,.video-feature,.contact-card,.policy-card,.parents-card,.gallery-toolbar,.gallery-card{background:#ffffffd9;border:1px solid #fff;color:#536b91;box-shadow:0 16px 38px #829dc41c}
+.rhymes-overlay{background:linear-gradient(0deg,#36446dbb,transparent)}
+.story-body p,.mini-feature p,.video-info p,.contact-card p,.parents-card p,.policy-card p{color:#7383a1}
+.story-tag,.video-info .tag{background:#e8f6ff;color:#8193d1;border:1px solid #fff}
+.count-number{color:#f29bb4;text-shadow:0 5px 0 #ffffff50}
+.count-word{color:#7282a3}
+.count-art{background:radial-gradient(circle at 50% 35%,#d9efff,#e7ddff 70%)}
+.swatch{border:3px solid #fff;box-shadow:0 10px 24px #8ca6d222}
+.shape{background:#eaf5ff;border:1px solid #fff}
+.video-placeholder{background:linear-gradient(145deg,#e4f5ff,#e8ddff)}
+.gallery-toolbar{padding:16px}
+.filter-btn{background:#e9f5ff;color:#7183a5;border:1px solid #fff}
+.filter-btn.active{background:linear-gradient(135deg,#ff91ad,#ffb27c);color:#fff;border-color:#fff}
+.gallery-search{background:#fff;color:#526991;border:1px solid #dceaf8;border-radius:15px}
+.parents-card{background:linear-gradient(120deg,#d8efff,#e3d8ff,#ffe3ee)}
+.parents-illustration{background:radial-gradient(circle,#c4eaff,#ded5ff);border:1px solid #fff}
+.parent-points span{background:#ffffffb8;color:#6078a2;border:1px solid #fff}
+.contact-icon{background:#e9f5ff;border:1px solid #fff}
+.contact-card h3,.video-info h3,.story-body h3{color:#43547f}
+.contact-card a{color:#e786a5}.contact-email{color:#7e91d2}
+.final-cta{background:radial-gradient(ellipse at 50% 0%,#c4eaff,#cfc6ff 60%,#f9dce9);border-top:1px solid #fff}
+.final-cta p{color:#64769b}
+.final-cta .button{background:linear-gradient(135deg,#ff91ad,#ffb27c);color:#fff}
+.policy-grid{color:#536b91}.policy-card h2{color:#43547f}
+footer{background:linear-gradient(135deg,#c4eaff,#d6caff,#f7dce9);color:#526991;border-top:1px solid #fff}
+footer a{color:#e27e9c}
+.magic-progress{background:linear-gradient(90deg,#7bd6ff,#a99bff,#ffb4d0,#ffd36e);box-shadow:0 0 15px #9bcaff55}
+.magic-sparkle{filter:drop-shadow(0 0 7px #a5caff);opacity:.35}
+.motion-reveal{transition-duration:.8s}
+@media(max-width:700px){
+ .site-header .nav{background:#ffffffed;border-color:#fff}
+ .nav-links{background:#fffffffa;border-color:#dbeafa}
+ .nav-links a{color:#5c7197}
+ .hero{padding:36px 0 60px}
+ .hero-visual{min-height:370px}
+ .kid-banner{background:linear-gradient(105deg,#c2eaff,#d9ccff,#ffe1ed)}
+ .trust-item{background:#ffffffd9}
+}
+
 </style>
 </head>
 <body>
@@ -533,34 +639,18 @@ footer a{color:#ffce56}
           <div class="hero-actions"><a class="button button-primary" href="#discover">Explore the fun <span>→</span></a><a class="button button-light" href="#videos">▶ Watch videos</a></div>
           <div class="hero-note"><div class="avatar-stack"><span>🧒</span><span>🐻</span><span>⭐</span></div><span>Made for curious little minds and the grown-ups who cheer them on.</span></div>
         </div>
-        <div class="hero-visual">
-          <div class="hero-orbit space-orbit orbit-a"></div>
-          <div class="hero-orbit space-orbit orbit-b"></div>
-          <div class="space-scene" role="img" aria-label="A friendly little astronaut exploring a magical galaxy with planets, stars, a rocket and our animal friends">
-            <div class="space-stars" aria-hidden="true"><i>✦</i><i>✧</i><i>✦</i><i>·</i><i>✧</i><i>✦</i><i>·</i><i>✧</i></div>
-            <div class="space-planet planet-purple"><span class="planet-ring"></span></div>
-            <div class="space-planet planet-gold"></div>
-            <div class="space-moon"></div>
-            <div class="space-rocket" aria-hidden="true"><span class="rocket-window">●</span><span class="rocket-flame">🔥</span></div>
-            <div class="space-astronaut" aria-hidden="true">
-              <svg viewBox="0 0 340 410" class="astronaut-svg" xmlns="http://www.w3.org/2000/svg">
-                <defs><linearGradient id="suitGrad" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8fcff"/><stop offset="1" stop-color="#a9d8ff"/></linearGradient><linearGradient id="glassGrad" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#75d5ff"/><stop offset="1" stop-color="#5964c9"/></linearGradient></defs>
-                <ellipse cx="175" cy="390" rx="106" ry="18" fill="#020b1c" opacity=".35"/>
-                <g class="astronaut-backpack"><rect x="78" y="182" width="53" height="126" rx="23" fill="#8bbdf0" stroke="#fff" stroke-width="8"/><rect x="87" y="206" width="35" height="24" rx="10" fill="#ffcc53"/><rect x="87" y="251" width="35" height="24" rx="10" fill="#69d9d0"/></g>
-                <g class="astronaut-body"><path d="M119 198 Q170 170 221 198 L245 310 Q240 342 211 350 L129 350 Q100 341 98 310Z" fill="url(#suitGrad)" stroke="#fff" stroke-width="10"/><rect x="132" y="234" width="76" height="57" rx="18" fill="#183969" stroke="#8ed8ff" stroke-width="5"/><circle cx="153" cy="252" r="7" fill="#ffcf55"/><circle cx="185" cy="252" r="7" fill="#68e3d3"/><path d="M149 270 Q170 283 192 270" stroke="#9fdfff" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M117 213 Q83 235 80 274" stroke="#fff" stroke-width="30" stroke-linecap="round"/><path d="M224 215 Q263 232 257 273" stroke="#fff" stroke-width="30" stroke-linecap="round"/><circle cx="77" cy="280" r="22" fill="#c8e8ff" stroke="#fff" stroke-width="8"/><circle cx="259" cy="280" r="22" fill="#c8e8ff" stroke="#fff" stroke-width="8"/><path d="M139 346 L132 378 Q130 390 145 390 H163 Q176 388 173 378 L170 346" fill="#f7fbff" stroke="#fff" stroke-width="8"/><path d="M185 346 L183 378 Q180 390 195 390 H213 Q226 388 221 378 L218 346" fill="#f7fbff" stroke="#fff" stroke-width="8"/></g>
-                <g class="astronaut-head"><circle cx="170" cy="145" r="101" fill="#f6fbff" stroke="#fff" stroke-width="11"/><circle cx="170" cy="145" r="78" fill="url(#glassGrad)" stroke="#a4dfff" stroke-width="9"/><ellipse cx="145" cy="145" rx="16" ry="23" fill="#18345f"/><ellipse cx="195" cy="145" rx="16" ry="23" fill="#18345f"/><circle cx="150" cy="137" r="5" fill="#fff"/><circle cx="200" cy="137" r="5" fill="#fff"/><path d="M150 177 Q170 192 191 177" fill="none" stroke="#ffb7b9" stroke-width="9" stroke-linecap="round"/><ellipse cx="130" cy="168" rx="14" ry="8" fill="#ff8fae" opacity=".75"/><ellipse cx="210" cy="168" rx="14" ry="8" fill="#ff8fae" opacity=".75"/></g>
-                <circle cx="105" cy="94" r="9" fill="#ffcc55"/><circle cx="233" cy="97" r="8" fill="#72e3d5"/>
-              </svg>
-            </div>
-            <div class="space-mascot mascot-bear" aria-label="Bear friend">🐻<span>Bear</span></div>
-            <div class="space-mascot mascot-bunny" aria-label="Bunny friend">🐰<span>Bunny</span></div>
-            <div class="space-mascot mascot-fox" aria-label="Fox friend">🦊<span>Fox</span></div>
-            <div class="space-mascot mascot-cat" aria-label="Cat friend">🐱<span>Cat</span></div>
-            <div class="space-cloud cloud-left"></div><div class="space-cloud cloud-right"></div>
-            <div class="space-platform"></div>
+        <div class="hero-visual magical-visual">
+          <div class="magic-sky" aria-hidden="true">
+            <span class="sky-star star-a">✦</span><span class="sky-star star-b">✧</span><span class="sky-star star-c">✦</span><span class="sky-star star-d">✧</span>
+            <span class="sky-cloud cloud-a"></span><span class="sky-cloud cloud-b"></span><span class="sky-cloud cloud-c"></span>
+            <div class="floating-island island-small island-left"><div class="island-grass"></div><div class="tiny-tree tree-one"></div><div class="tiny-tree tree-two"></div><span class="island-character">🐰</span></div>
+            <div class="floating-island island-main"><div class="island-grass"></div><div class="island-house"><div class="house-roof"></div><div class="house-body"><span class="house-window"></span><span class="house-door"></span><span class="house-window"></span></div></div><div class="tiny-tree tree-main"></div><div class="flower flower-one">🌼</div><div class="flower flower-two">🌷</div><span class="island-character main-bear">🐻</span><span class="island-character main-fox">🦊</span></div>
+            <div class="floating-island island-right"><div class="island-grass"></div><div class="tiny-tree tree-three"></div><span class="island-character">🐱</span><div class="mini-rainbow"></div></div>
+            <div class="magic-rainbow"></div>
+            <div class="magic-cloud-base"></div>
           </div>
-          <div class="float-card float-one">🔤 <span>ABC time<strong>Letters & first words</strong></span></div>
-          <div class="float-card float-two">🎵 <span>Sing together<strong>Rhymes & happy songs</strong></span></div>
+          <div class="float-card float-one">🔤 <span>ABC garden<strong>Letters & first words</strong></span></div>
+          <div class="float-card float-two">🎵 <span>Music meadow<strong>Rhymes & happy songs</strong></span></div>
           <div class="float-card float-three" aria-hidden="true">✨</div>
         </div>
       </div>
@@ -864,6 +954,26 @@ footer a{color:#ffce56}
       });
     })();
 
-  </script>
+  
+/* Design 2 motion — accessible gentle floating-island atmosphere */
+(()=> {
+ const reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+ const scene=document.querySelector(".magic-sky");
+ if(scene&&!reduce){
+   scene.querySelectorAll(".floating-island,.sky-cloud,.sky-star").forEach((el,i)=>{
+     el.animate([{transform:"translateY(0px)"},{transform:"translateY("+(i%2?-10:9)+"px)"},{transform:"translateY(0px)"}],{duration:5200+i*420,iterations:Infinity,easing:"ease-in-out"});
+   });
+ }
+ const revealTargets=[...document.querySelectorAll(".section-head,.path-card,.free-showcase,.learning-intro,.alphabet-panel,.count-card,.count-art,.play-panel,.rhymes-feature,.story-card,.video-feature,.gallery-card,.parents-card,.contact-card,.final-cta")];
+ if("IntersectionObserver" in window && !reduce){
+   revealTargets.forEach(el=>el.classList.add("island-reveal"));
+   const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{
+     if(entry.isIntersecting){entry.target.classList.add("island-visible");observer.unobserve(entry.target);}
+   }),{threshold:.12});
+   revealTargets.forEach(el=>observer.observe(el));
+ }
+})();
+
+</script>
 </body>
 </html>
